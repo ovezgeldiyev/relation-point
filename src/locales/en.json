@@ -1,0 +1,189 @@
+{
+  "header": {
+    "home": "Home",
+    "language": "Language",
+    "notifications": "Notifications",
+    "wallet": "Wallet"
+  },
+  "languages": {
+    "en": "EN",
+    "br": "PT/BR"
+  },
+  "breadcrumbs": {
+    "dashboard": "Dashboard",
+    "profile": "Profile",
+    "settings": "Settings",
+    "transactions": "Transactions"
+  },
+  "sidebar": {
+    "companyName": "Kotai Payments",
+    "navigation": {
+      "home": "Home",
+      "charge": "Charge",
+      "wallet": "Wallet",
+      "history": "History",
+      "pay": "Pay",
+      "settings": "Settings",
+      "logout": "Logout"
+    }
+  },
+    "dashboard": {
+    "title": "Dashboard",
+    "buttons": {
+      "charge": "Charge",
+      "pay": "Pay"
+    },
+    "totalReceived": "Total Received",
+    "today": "Today",
+    "paymentHistory": {
+      "title": "Payment History",
+      "viewAll": "View All",
+      "noPayments": "No payments recorded",
+      "noPaymentsDesc": "There is no payment history. Make a payment now in a simple and secure way."
+    },
+    "latestCharges": {
+      "title": "Latest Charges",
+      "viewAll": "View All",
+      "noCharges": "No charges created",
+      "noChargesDesc": "You don't have any charge records. Create one now and receive instantly with security."
+    },
+    "status": {
+      "pending": "Pending",
+      "confirmed": "Confirmed",
+      "expired": "Expired"
+    }
+  },
+    "connectWallet": {
+    "title": "Connect Wallet",
+    "subtitle": "Select the wallet you want to connect",
+    "buttons": {
+      "connect": "Connect Wallet",
+      "insertManually": "Insert Manually",
+      "backToHome": "Back to Home"
+    }
+  },
+    "insertWallet": {
+    "title": "Insert Wallet Manually",
+    "walletAddress": "Wallet Address",
+    "placeholder": "0x13...121o",
+    "paste": "Paste",
+    "buttons": {
+      "back": "Back",
+      "connect": "Connect Wallet"
+    }
+  },
+    "success": {
+    "walletConnected": "Wallet successfully connected",
+    "readyToUse": "Your wallet is now ready to use",
+    "buttons": {
+      "continue": "Continue"
+    }
+  },
+    "history": {
+    "tabs": {
+      "charges": "Charges",
+      "payments": "Payments"
+    },
+    "buttons": {
+      "charge": "Charge",
+      "pay": "Pay"
+    },
+    "filters": {
+      "all": "All",
+      "confirmed": "Confirmed",
+      "pending": "Pending",
+      "expired": "Expired"
+    },
+    "viewDetails": "View Details",
+    "pagination": {
+      "previous": "Previous",
+      "next": "Next"
+    }
+  },
+ "landing": {
+    "title": "KotaiPayments",
+    "subtitle": "Cryptocurrency payments, fast, secure and decentralized",
+    "button": "To start"
+  },
+    "settings": {
+    "title": "Settings",
+    "buttons": {
+      "changePassword": "Change Password",
+      "edit": "Edit",
+      "seeAll": "See All"
+    },
+    "profile": {
+      "title": "Logo/Theme",
+      "selectFile": "Select a file",
+      "fileRequirements": "PNG, JPG up to 2MB",
+      "themeColor": "Theme Color"
+    },
+    "wallets": {
+      "title": "Receiving Wallets",
+      "status": {
+        "active": "Active",
+        "disabled": "Disabled"
+      }
+    },
+    "network": {
+      "title": "Default Token/Network",
+      "defaultCurrency": "Default Currency",
+      "network": "Network",
+      "security": "Security",
+      "twoFactor": {
+        "title": "Two-Factor Authentication",
+        "description": "Add an extra layer of security"
+      },
+      "loginNotifications": {
+        "title": "Login Notifications",
+        "description": "Receive alerts about new logins"
+      }
+    },
+    "system": {
+      "title": "System",
+      "interfaceLanguage": "Interface Language",
+      "timeZone": "Time Zone",
+      "dateFormat": "Date Format"
+    }
+  },
+    "charges": {
+    "create": {
+      "title": "Create Charge",
+      "amount": "Amount (BRL)",
+      "paymentNetwork": "Payment Network",
+      "validity": "Validity",
+      "validityOptions": {
+        "30m": "30 minutes",
+        "unlimited": "Unlimited"
+      },
+      "identifier": "Identifier",
+      "description": "Description (optional)",
+      "descriptionPlaceholder": "Payment description...",
+      "buttons": {
+        "generate": "Generate Charge",
+        "cancel": "Cancel"
+      }
+    },
+    "share": {
+      "title": "Share QR Code",
+      "waitingPayment": "Waiting for Payment",
+      "expiresIn": "Expires in",
+      "qrCode": "QR Code for Payment",
+      "shareQr": "Share QR Code",
+      "buttons": {
+        "cancel": "Cancel"
+      }
+    },
+    "timeline": {
+      "title": "Timeline",
+      "status": {
+        "pending": "Pending",
+        "confirmed": "Confirmed",
+        "expired": "Expired"
+      }
+    },
+    "token": {
+      "title": "Token Distribution"
+    }
+  }
+}

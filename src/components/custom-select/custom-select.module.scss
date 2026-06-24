@@ -1,0 +1,99 @@
+@use "../../assets/css/components/1-main/mixin.scss" as *;
+.select {
+  position: relative;
+  @include rtlIn {
+    &__value {
+      margin: 0 4px 0 0;
+    }
+    &__selected {
+      padding: 5px 12px 5px 8px;
+    }
+  }
+  &__title {
+    font-weight: 500;
+    font-size: 13px;
+    line-height: 20px;
+    letter-spacing: -0.006em;
+    color: var(--soft-400);
+  }
+  &__selected {
+    display: flex;
+    align-items: center;
+    padding: 5px 8px 5px 12px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    background: var(--white);
+    box-shadow:
+      0px 3px 3px -1.5px rgba(23, 23, 23, 0.06),
+      0px 1px 1px -0.5px rgba(23, 23, 23, 0.06),
+      0px 0px 0px 1px rgba(23, 23, 23, 0.02);
+    border-radius: 96px;
+    border: 1px solid transparent;
+    &:hover {
+      border-color: var(--primary);
+    }
+    &:focus {
+      border-color: var(--primary);
+    }
+    svg {
+      width: 18px;
+      height: 18px;
+      color: var(--soft-400);
+    }
+  }
+  &__label {
+    display: flex;
+    align-items: center;
+  }
+  &__value {
+    font-size: 14px;
+    line-height: 20px;
+    min-width: 10px;
+    margin-left: 4px;
+    display: flex;
+    justify-content: center;
+    color: var(--sub-600);
+  }
+  &__options {
+    width: 40px;
+    position: absolute;
+    top: 100%;
+    right: 0;
+    border-radius: 10px;
+    border-top: unset;
+    max-height: 200px;
+    overflow-y: auto;
+    background: var(--weak-25);
+    border: 1px solid var(--gray-200);
+  }
+  &__option {
+    font-family: var(--main-font);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 17px;
+    color: var(--sub-600);
+    background: var(--white);
+    @include transition;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    justify-content: center;
+    text-align: center;
+    padding: 4px;
+    &:hover {
+      background: var(--gray-200);
+    }
+    span {
+      @include ellipsis(1);
+    }
+  }
+}
+// 750px
+@include sm-md {
+  .select {
+    &__label {
+      flex: 1;
+      justify-content: space-between;
+    }
+  }
+}

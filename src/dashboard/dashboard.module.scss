@@ -1,0 +1,223 @@
+@use "../assets/css/components/1-main/mixin.scss" as *;
+
+.dash {
+  position: relative;
+  background: var(--white);
+  border: 1px solid var(--gray-200);
+  border-radius: 24px;
+  @include rtlIn {
+  }
+  &__inner {
+    height: calc(100vh - 87px);
+    padding: 18px 24px;
+    overflow-y: auto;
+    &::-webkit-scrollbar {
+      display: none;
+    }
+  }
+  &__main {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    img {
+      width: 100%;
+    }
+  }
+  &__tools {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 70px;
+  }
+  &__selects {
+    display: flex;
+    padding: 3px;
+    background: var(--weak-25);
+    border: 1px solid var(--gray-200);
+    border-radius: 999px;
+    &-item {
+      margin-right: 4px;
+      &:last-child {
+        margin: 0;
+      }
+    }
+  }
+}
+.search {
+  width: calc(50% - 140px);
+  max-width: 250px;
+  display: flex;
+  position: relative;
+  @include rtlIn {
+    input {
+      padding: 8px 36px 8px 40px;
+    }
+    svg {
+      right: 10px;
+      left: unset;
+    }
+  }
+  input {
+    width: 100%;
+    font-family: var(--main-font);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: -0.006em;
+    color: var(--strong-950);
+    background: transparent;
+    padding: 8px 40px 8px 36px;
+    background: var(--weak-25);
+    border: 1px solid var(--gray-200);
+    border-radius: 999px;
+    transition: 0.3s ease;
+    &::placeholder {
+      color: var(--soft-400);
+    }
+    &:hover {
+      border-color: var(--primary);
+    }
+    &:focus {
+      border-color: var(--primary);
+    }
+  }
+  svg {
+    position: absolute;
+    z-index: 2;
+    pointer-events: none;
+    top: 50%;
+    left: 10px;
+    width: 20px;
+    height: 20px;
+    color: var(--soft-400);
+    transform: translateY(-50%);
+  }
+}
+.actions {
+  width: 235px;
+  display: flex;
+  justify-content: flex-end;
+  @include rtlIn {
+    button {
+      margin: 0 0 0 8px;
+    }
+  }
+  button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 36px;
+    height: 36px;
+    background: var(--weak-25);
+    border: 1px solid var(--gray-200);
+    border-radius: 999px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    margin-right: 8px;
+    color: var(--sub-600);
+    &:last-child {
+      margin: 0 !important;
+    }
+    &:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+    svg {
+      width: 20px;
+      height: 20px;
+    }
+  }
+}
+// 1180px
+@include xlg-xxlg {
+  .dash {
+    &__inner {
+      padding: 18px 20px;
+    }
+    &__main {
+      width: 100%;
+    }
+    &__tools {
+      margin-bottom: 42px;
+    }
+  }
+  .search {
+    width: 230px;
+  }
+  .actions {
+    width: 210px;
+  }
+}
+// 1024px
+@include lg-xlg {
+  .dash {
+    background: transparent;
+    border: unset;
+    border-radius: 0;
+    &__inner {
+      background: var(--white);
+      border: 1px solid var(--gray-200);
+      border-radius: 24px;
+    }
+  }
+  .search {
+    width: 210px;
+  }
+  .actions {
+    width: 200px;
+  }
+}
+// 750px
+@include sm-md {
+  .dash {
+    &__inner {
+      padding: 16px 16px 92px;
+      height: unset;
+      position: relative;
+    }
+    &__main {
+      margin: 0 -16px;
+      width: calc(100% + 32px);
+      justify-content: center;
+      overflow: hidden;
+      &::-webkit-scrollbar {
+        display: none;
+      }
+      img {
+        width: 800px;
+        transform: translateX(-3%);
+      }
+    }
+    &__tools {
+      flex-direction: column;
+    }
+    &__selects {
+      justify-content: space-between;
+      &-item {
+        width: calc(50% - 2px);
+        margin: 0;
+      }
+    }
+  }
+  .search {
+    width: 100%;
+    max-width: unset;
+    margin-bottom: 14px;
+  }
+  .actions {
+    width: 100%;
+    justify-content: center;
+    position: absolute;
+    bottom: 22px;
+    left: 0;
+  }
+}
+// 540px
+@include xsm-sm {
+  .dash {
+    padding-bottom: 84px;
+    &__inner {
+      min-height: calc(100vh - 164px);
+    }
+  }
+}

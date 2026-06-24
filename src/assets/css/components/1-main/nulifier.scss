@@ -1,0 +1,142 @@
+@use "./mixin.scss" as *;
+html,
+body {
+  scroll-behavior: smooth;
+}
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  border: none;
+  outline: none;
+  box-sizing: border-box;
+}
+button {
+  outline: none;
+}
+button:focus {
+  outline: none;
+}
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+/* width */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+/* Track */
+::-webkit-scrollbar-track {
+  background: #fff;
+}
+
+/* Handle */
+::-webkit-scrollbar-thumb {
+  background: rgba($color: #000, $alpha: 0.2);
+  border-radius: 10px;
+}
+
+/* Handle on hover */
+::-webkit-scrollbar-thumb:hover {
+  background: rgba($color: #000, $alpha: 0.3);
+}
+/*** 
+====================================================================
+Global Settings
+====================================================================
+   ***/
+body {
+  font-family: var(--main-font);
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 20px;
+  color: var(--sub-600);
+  background: var(--weak-25);
+  &.hide-scroll {
+    overflow: hidden;
+    height: unset !important;
+  }
+}
+a {
+  text-decoration: none;
+  opacity: 1;
+  color: var(--white);
+  transition: 0.3s ease;
+  cursor: pointer;
+  &:hover {
+    opacity: 0.88;
+  }
+}
+button {
+  background: transparent;
+}
+ul {
+  li {
+    list-style: none;
+  }
+}
+input[type="search"]::-webkit-search-decoration,
+input[type="search"]::-webkit-search-cancel-button,
+input[type="search"]::-webkit-search-results-button,
+input[type="search"]::-webkit-search-results-decoration {
+  display: none;
+}
+.auto__container {
+  position: relative;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+.main {
+  overflow: hidden;
+  position: relative;
+  padding: 6px 6px 6px 272px;
+  @include rtlIn {
+    padding: 6px 272px 6px 6px;
+  }
+  &.big {
+    padding: 6px 6px 6px 70px;
+    @include rtlIn {
+      padding: 6px 70px 6px 6px;
+    }
+  }
+  // &::before {
+  //   position: absolute;
+  //   top: 0;
+  //   left: 0;
+  //   width: 100%;
+  //   height: 100%;
+  //   content: "";
+  //   background:
+  //     linear-gradient(268deg, rgba(243, 244, 246, 0) 32.65%, #f3f4f6 93.63%),
+  //     linear-gradient(183deg, #fd7336 24.11%, #d7a7ff 42.89%, #affaff 62.49%);
+  //   opacity: 0.3;
+  //   filter: blur(75px);
+  // }
+}
+// 1180px
+@include xlg-xxlg {
+  .main {
+    padding-left: 240px;
+    @include rtlIn {
+      padding-right: 240px;
+    }
+  }
+}
+// 1024px
+@include lg-xlg {
+  .main {
+    padding: 0;
+    @include rtlIn {
+      padding: 0;
+    }
+    &.big {
+      padding: 0;
+      @include rtlIn {
+        padding: 0;
+      }
+    }
+  }
+}

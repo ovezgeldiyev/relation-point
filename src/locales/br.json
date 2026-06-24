@@ -1,0 +1,190 @@
+{
+  "header": {
+    "home": "Início",
+    "language": "Idioma",
+    "notifications": "Notificações",
+    "wallet": "Carteira"
+  },
+  "languages": {
+    "en": "EN",
+    "br": "PT/BR"
+  },
+  "breadcrumbs": {
+    "dashboard": "Painel",
+    "profile": "Perfil",
+    "settings": "Configurações",
+    "transactions": "Transações"
+  },
+  "sidebar": {
+    "companyName": "Kotai Payments",
+    "navigation": {
+      "home": "Início",
+      "charge": "Cobrar",
+      "wallet": "Carteira",
+      "history": "Histórico",
+      "pay": "Pagar",
+      "settings": "Configurações",
+      "logout": "Sair"
+    }
+  },
+    "dashboard": {
+    "title": "Painel",
+    "buttons": {
+      "charge": "Cobrar",
+      "pay": "Pagar"
+    },
+    "totalReceived": "Total Recebido",
+    "today": "Hoje",
+    "paymentHistory": {
+      "title": "Histórico de Pagamentos",
+      "viewAll": "Ver Todos",
+      "noPayments": "Nenhum pagamento registrado",
+      "noPaymentsDesc": "Não há histórico de pagamentos. Faça um pagamento agora de forma simples e segura."
+    },
+    "latestCharges": {
+      "title": "Últimas Cobranças",
+      "viewAll": "Ver Todos",
+      "noCharges": "Nenhuma cobrança criada",
+      "noChargesDesc": "Você não tem registros de cobrança. Crie uma agora e receba instantaneamente com segurança."
+    },
+    "status": {
+      "pending": "Pendente",
+      "confirmed": "Confirmado",
+      "expired": "Expirado"
+    }
+  },
+    "connectWallet": {
+    "title": "Conectar Carteira",
+    "subtitle": "Selecione a carteira que deseja conectar",
+    "buttons": {
+      "connect": "Conectar Carteira",
+      "insertManually": "Inserir Manualmente",
+      "backToHome": "Voltar para Início"
+    }
+  },
+    "insertWallet": {
+    "title": "Inserir Carteira Manualmente",
+    "walletAddress": "Endereço da Carteira",
+    "placeholder": "0x13...121o",
+    "paste": "Colar",
+    "buttons": {
+      "back": "Voltar",
+      "connect": "Conectar Carteira"
+    }
+  },
+  "success": {
+    "walletConnected": "Carteira conectada com sucesso",
+    "readyToUse": "Sua carteira está pronta para uso",
+    "buttons": {
+      "continue": "Continuar"
+    }
+  },
+    "history": {
+    "tabs": {
+      "charges": "Cobranças",
+      "payments": "Pagamentos"
+    },
+    "buttons": {
+      "charge": "Cobrar",
+      "pay": "Pagar"
+    },
+    "filters": {
+      "all": "Todos",
+      "confirmed": "Confirmados",
+      "pending": "Pendentes",
+      "expired": "Expirados"
+    },
+    "viewDetails": "Ver Detalhes",
+    "pagination": {
+      "previous": "Anterior",
+      "next": "Próximo"
+    }
+  },
+  "landing": {
+    "title": "KotaiPayments",
+    "subtitle": "Pagamentos com criptomoedas, rápidos, seguros e descentralizados",
+    "button": "Começar"
+  },
+    "settings": {
+    "title": "Configurações",
+    "buttons": {
+      "changePassword": "Alterar Senha",
+      "edit": "Editar",
+      "seeAll": "Ver Todos"
+    },
+    "profile": {
+      "title": "Logo/Tema",
+      "selectFile": "Selecionar arquivo",
+      "fileRequirements": "PNG, JPG até 2MB",
+      "themeColor": "Cor do Tema"
+    },
+    "wallets": {
+      "title": "Carteiras de Recebimento",
+      "status": {
+        "active": "Ativo",
+        "disabled": "Desativado"
+      }
+    },
+    "network": {
+      "title": "Token/Rede Padrão",
+      "defaultCurrency": "Moeda Padrão",
+      "network": "Rede",
+      "security": "Segurança",
+      "twoFactor": {
+        "title": "Autenticação de Dois Fatores",
+        "description": "Adicione uma camada extra de segurança"
+      },
+      "loginNotifications": {
+        "title": "Notificações de Login",
+        "description": "Receba alertas sobre novos logins"
+      }
+    },
+    "system": {
+      "title": "Sistema",
+      "interfaceLanguage": "Idioma da Interface",
+      "timeZone": "Fuso Horário",
+      "dateFormat": "Formato de Data"
+    }
+  },
+    "charges": {
+    "create": {
+      "title": "Criar Cobrança",
+      "amount": "Valor (BRL)",
+      "paymentNetwork": "Rede de Pagamento",
+      "validity": "Validade",
+      "validityOptions": {
+        "30m": "30 minutos",
+        "unlimited": "Ilimitado"
+      },
+      "identifier": "Identificador",
+      "description": "Descrição (opcional)",
+      "descriptionPlaceholder": "Descrição do pagamento...",
+      "buttons": {
+        "generate": "Gerar Cobrança",
+        "cancel": "Cancelar"
+      }
+    },
+    "share": {
+      "title": "Compartilhar QR Code",
+      "waitingPayment": "Aguardando Pagamento",
+      "expiresIn": "Expira em",
+      "qrCode": "QR Code para Pagamento",
+      "shareQr": "Compartilhar QR Code",
+      "buttons": {
+        "cancel": "Cancelar"
+      }
+    },
+    "timeline": {
+      "title": "Linha do Tempo",
+      "status": {
+        "pending": "Pendente",
+        "confirmed": "Confirmado",
+        "expired": "Expirado"
+      }
+    },
+    "token": {
+      "title": "Distribuição de Token"
+    }
+  }
+
+}

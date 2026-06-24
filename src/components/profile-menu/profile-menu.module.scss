@@ -1,0 +1,198 @@
+@use "../../assets/css/components/1-main/mixin.scss" as *;
+.menu {
+  position: fixed;
+  bottom: 64px;
+  left: 228px;
+  width: 248px;
+  display: flex;
+  flex-direction: column;
+  padding: 6px;
+  z-index: 10;
+  background: var(--white);
+  box-shadow:
+    0px 20px 20px -10px rgba(23, 23, 23, 0.04),
+    0px 10px 10px -5px rgba(23, 23, 23, 0.04),
+    0px 6px 6px -3px rgba(23, 23, 23, 0.04),
+    0px 3px 3px -1.5px rgba(23, 23, 23, 0.04),
+    0px 1px 1px -0.5px rgba(23, 23, 23, 0.04),
+    0px 0px 0px 1px rgba(23, 23, 23, 0.08),
+    inset 0px -1px 1px -0.5px rgba(23, 23, 23, 0.06);
+  border-radius: 18px;
+  @include rtlIn {
+    left: unset;
+    right: 228px;
+    &__item {
+      svg {
+        margin: 0 0 0 8px;
+      }
+    }
+  }
+  @include darkIn {
+    box-shadow:
+      0px 10px 30px rgba(0, 0, 0, 0.6),
+      0px 0px 0px 1px rgba(255, 255, 255, 0.04);
+  }
+  &__group {
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--gray-200);
+    margin-bottom: 6px;
+    &:last-child {
+      margin: 0;
+      padding: 0;
+      border: unset;
+    }
+  }
+  &__item {
+    display: flex;
+    align-items: center;
+    position: relative;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: -0.006em;
+    color: var(--sub-600);
+    padding: 8px;
+    border-radius: 8px;
+    transition: 0.3s ease;
+    cursor: pointer;
+    &:hover {
+      opacity: 1;
+      background: var(--weak-25);
+      color: var(--strong-950);
+      svg {
+        color: var(--sub-600);
+      }
+    }
+    svg {
+      width: 20px;
+      height: 20px;
+      margin-right: 8px;
+      color: var(--soft-400);
+      transition: 0.3s ease;
+    }
+  }
+  &__terms {
+    padding: 8px;
+    p {
+      font-weight: 400;
+      font-size: 12px;
+      line-height: 16px;
+      color: var(--soft-400);
+    }
+  }
+}
+.profile {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 8px;
+  @include rtlIn {
+    &__avatar {
+      margin: 0 0 0 12px;
+    }
+  }
+  &__avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    margin-right: 12px;
+    background: var(--gray-200);
+    overflow: hidden;
+    img {
+      position: absolute;
+      top: 0;
+      left: 0;
+      z-index: 3;
+      @include fullImage;
+      background: var(--gray-200);
+    }
+    span {
+      font-weight: 500;
+      font-size: 16px;
+      line-height: 24px;
+      letter-spacing: -0.011em;
+      color: var(--strong-950);
+    }
+  }
+  &__content {
+    flex: 1;
+  }
+  h6 {
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: -0.006em;
+    color: var(--strong-950);
+    margin-bottom: 2px;
+  }
+  p {
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 16px;
+    color: var(--soft-400);
+  }
+}
+.toggle {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  width: 28px;
+  height: 16px;
+  background: var(--gray-200);
+  border-radius: 999px;
+  cursor: pointer;
+  @include rtlIn {
+    right: unset;
+    left: 10px;
+    &.active {
+      span {
+        transform: translate(-12px, -50%);
+      }
+    }
+    span {
+      left: unset;
+      right: 2px;
+    }
+  }
+  &.active {
+    background: var(--primary);
+    @include darkIn {
+      box-shadow: 0 0 0 2px rgba(76, 111, 255, 0.25);
+    }
+    span {
+      transform: translate(12px, -50%);
+      background: #ffffff;
+    }
+  }
+  span {
+    position: absolute;
+    top: 50%;
+    left: 2px;
+    width: 12px;
+    height: 12px;
+    transform: translateY(-50%);
+    background: var(--white);
+    box-shadow:
+      0px 4px 8px rgba(27, 28, 29, 0.06),
+      0px 2px 4px rgba(14, 18, 27, 0.08);
+    border-radius: 50%;
+    transition: 0.3s ease;
+    &::before {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      content: "";
+      transform: translate(-50%, -50%);
+      background: var(--gray-200);
+      transition: 0.3s ease;
+    }
+  }
+}
